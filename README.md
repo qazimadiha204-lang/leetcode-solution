@@ -7,7 +7,7 @@ my LeetCode solution in java
 
 **Solution:** Store prefix sums and their frequencies in a HashMap. For each prefix, check how many times `prefix - k` has occurred before, that count is added to the answer.
 
-**Code:** [SubarraySumEqualsK.java](./SubarraySumEqualsK.java)
+**Code:** [560-subarray-sum.java](./560-subarray-sum.java)
 
 **Input:** `[1, 1, 1] , K = 2`
 **Output:** `2`
