@@ -21,7 +21,7 @@
 
 
     public static void main(String[] args) {
-        arraycc s = new arraycc();
+        subarraysumequalsk s = new subarraysumequalsk ();
         int[] nums = {1, 1, 1};
         int k = 2;
         
